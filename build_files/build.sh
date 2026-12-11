@@ -64,6 +64,7 @@ dnf5 -y install SDL2_image \
 		iwd \
 		jetbrains-mono-fonts-all \
 		lm_sensors \
+		niri \
 		noctalia \
 		parted \
 		podman-compose \
@@ -89,10 +90,6 @@ dnf5 -y install SDL2_image \
 		zsh-syntax-highlighting \
 		zoxide
 
-dnf5 -y copr enable yalter/niri
-dnf5 -y install niri
-dnf5 -y copr disable yalter/niri
-
 cat <<EOT > /etc/yum.repos.d/smallstep.repo
 [smallstep]
 name=Smallstep
@@ -117,7 +114,7 @@ dnf5 -y swap ffmpeg-free ffmpeg --allowerasing
 dnf5 -y install mesa-va-drivers-freeworld libva-utils gstreamer1-plugin-openh264
 dnf5 -y config-manager disable "rpmfusion*"
 dnf5 -y install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
-dnf5 -y install umbriel-nightly
+dnf5 -y install umbriel umbriel-bash-completion.noarch umbriel-zsh-completion.noarch
 dnf5 -y config-manager disable "terra"
 
 dnf5 list --installed kernel
