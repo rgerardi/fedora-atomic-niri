@@ -114,7 +114,7 @@ dnf5 -y swap ffmpeg-free ffmpeg --allowerasing
 dnf5 -y install mesa-va-drivers-freeworld libva-utils gstreamer1-plugin-openh264
 dnf5 -y config-manager disable "rpmfusion*"
 dnf5 -y install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
-dnf5 -y install umbriel-nightly
+dnf5 -y install umbriel umbriel-bash-completion.noarch umbriel-zsh-completion.noarch
 dnf5 -y config-manager disable "terra"
 
 dnf5 list --installed kernel
