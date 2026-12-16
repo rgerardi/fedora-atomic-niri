@@ -66,6 +66,7 @@ dnf5 -y install SDL2_image \
 		lm_sensors \
 		niri \
 		noctalia \
+		openssl3-libs \
 		parted \
 		podman-compose \
 		podman-machine \
