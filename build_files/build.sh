@@ -86,6 +86,7 @@ dnf5 -y install SDL2_image \
 		wev \
 		wl-clipboard \
 		wofi \
+		wtype \
 		zsh \
 		zsh-autosuggestions \
 		zsh-syntax-highlighting \
