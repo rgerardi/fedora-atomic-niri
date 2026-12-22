@@ -58,9 +58,6 @@ dnf5 -y install SDL2_image \
 		gum \
 		htop \
 		imv \
-		incus \
-		incus-client \
-		incus-tools \
 		iwd \
 		jetbrains-mono-fonts-all \
 		lm_sensors \
