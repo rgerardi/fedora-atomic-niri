@@ -58,14 +58,12 @@ dnf5 -y install SDL2_image \
 		gum \
 		htop \
 		imv \
-		incus \
-		incus-client \
-		incus-tools \
 		iwd \
 		jetbrains-mono-fonts-all \
 		lm_sensors \
 		niri \
 		noctalia \
+		openssl3-libs \
 		parted \
 		podman-compose \
 		podman-machine \
@@ -85,6 +83,7 @@ dnf5 -y install SDL2_image \
 		wev \
 		wl-clipboard \
 		wofi \
+		wtype \
 		zsh \
 		zsh-autosuggestions \
 		zsh-syntax-highlighting \

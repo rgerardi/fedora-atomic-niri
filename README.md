@@ -6,9 +6,9 @@ A custom [bootc](https://github.com/bootc-dev/bootc) image built from the Univer
 
 > **Note:** This image only provides packages — it ships no built-in configuration (no niri config, dotfiles, themes, or system settings). You are expected to configure the entire system yourself.
 
-- **Compositor & desktop**: niri, [waybar](https://github.com/Alexays/Waybar), nwg-bar, [dunst](https://github.com/dunst-project/dunst), wofi, swaybg, swayidle, foot, imv, wev, wl-clipboard, grim, slurp
+- **Compositor & desktop**: niri, [waybar](https://github.com/Alexays/Waybar), [dunst](https://github.com/dunst-project/dunst), noctalia, wofi, swaybg, swayidle, foot, imv, wev, wl-clipboard, grim, slurp
 - **Shell & terminal**: zsh with autosuggestions and syntax highlighting, tmux, atuin, zoxide, fzf, fastfetch, glow, chafa, htop, powertop
-- **Containers & VMs**: podman (+ compose, machine, tui), distrobox, incus, ramalama, virtualization group
+- **Containers & VMs**: podman (+ compose, machine, tui), distrobox, ramalama, virtualization group
 - **Networking & security**: tailscale, step-cli (smallstep), rclone, socat, iwd
 - **Hardware & media**: fprintd (fingerprint PAM), brightnessctl, lm_sensors, gdisk, parted
 - **Codecs**: rpmfusion free/nonfree with the `ffmpeg-free` → `ffmpeg` swap, `mesa-va-drivers-freeworld`, `libva-utils`, `gstreamer1-plugin-openh264`
@@ -41,11 +41,11 @@ just format                      # shfmt on all *.sh
 
 ## Customization
 
-All customization lives in `build_files/build.sh`, which is invoked by the `Containerfile`. Add/remove packages there using `dnf5`; third-party and COPR repositories (yalter/niri, smallstep, terra, tailscale, rpmfusion) are enabled and then disabled again so they are not left enabled on the final image. The build ends with `dnf5 clean all`.
+All customization lives in `build_files/build.sh`, which is invoked by the `Containerfile`. Add/remove packages there using `dnf5`; third-party and COPR repositories (smallstep, terra, tailscale, rpmfusion) are enabled and then disabled again so they are not left enabled on the final image. The build ends with `dnf5 clean all`.
 
 ## Signing
 
-Published images are signed with [cosign](https://github.com/sigstore/cosign) using the repository's `SIGNING_SECRET`. The public key is committed at `cosign.pub`; never commit `cosign.key`. Verify with:
+Published images are signed with [cosign](https://github.com/sigstore/cosign) using the repository's `SIGNING_SECRET`. The public key is committed at `cosign.pub`; Verify with:
 
 ```bash
 cosign verify --key cosign.pub ghcr.io/rgerardi/fedora-atomic-niri:latest
