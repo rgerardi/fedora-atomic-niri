@@ -12,6 +12,7 @@ on:
       - testing
     paths-ignore:
       - '**/README.md'
+      - '**/SECURITY.md'
   workflow_dispatch:
 
 env:
